@@ -1,0 +1,347 @@
+AI Portfolio
+
+Project Title: Automation Expert for Video Generation– (USA) 
+
+Project Description:
+
+We successfully developed and delivered a fully functional automation system from scratch, designed for high-frequency video content posting with minimal human intervention. The project was structured into four key milestones: Trigger and Prompt Generation, Prepare and Submit Video Request, Monitor Video Status, and Retrieve and Update Results. This streamlined automation ensures efficient, scalable content creation with the least amount of manual input, aligning perfectly with the project goals. (n8n,fal.ai,GoogleSheet,Google Drive,)
+
+Key Features:
+
+1. Automated Prompt & Trigger System – Generates video prompts with minimal manual input.
+
+2. Seamless Video Request Submission – Automatically prepares and sends requests for video     creation.
+
+3. Real-Time Status Monitoring – Continuously tracks video generation progress and handles  updates.
+
+4. Result Retrieval & Integration – Fetches final outputs and updates relevant systems or databases.
+
+Objective:
+
+To design and implement a fully automated, end-to-end video content generation system that enables high-frequency posting with minimal human intervention, ensuring efficient prompt creation, video request handling, real-time monitoring, and seamless result integration.
+
+Outcome:
+
+A streamlined automation workflow capable of generating prompts, submitting video requests, monitoring status, and updating results, significantly reducing manual effort while ensuring consistent and efficient content delivery.
+
+Project Title: Patient  Remote Monitoring SaaS Platform – (UAE) 
+
+Project Description:
+
+We're building an AI-powered wellness check-in system using voice bots for elderly and mental health patients. It includes automated voice calls, real-time alerts, and a scalable MERN-based platform with AI voice integration (Vapi, ElevenLabs,  Hubspot). The system ensures secure, responsive, and efficient monitoring with Twilio, AWS, and Stripe integration.
+
+Key Features:
+
+1. AI Voice Bot Check-ins – Automated, natural voice interactions using Vapi, or ElevenLabs.
+
+2. Real-Time Alerts & Monitoring – Instant notifications for missed check-ins or flagged responses.
+
+3. Secure, Scalable MERN Platform – Robust backend with Twilio for voice, AWS for hosting, and Stripe for billing.
+
+4. Patient-Centric Design – Easy-to-use interface tailored for elderly and mental health users.
+
+Objective:
+
+To develop an AI-powered voice bot wellness check-in system that provides automated, secure, and responsive care for elderly and mental health patients through real-time voice interactions and integrated alert mechanisms.
+
+Outcome:
+
+A scalable MERN-based platform equipped with AI voice technology, ensuring proactive monitoring, timely alerts, and seamless communication, enhancing patient safety and reducing caregiver workload.
+
+Project Title: Lead Generation Platform (USA) 
+
+Project Description:
+
+We built an automated B2B lead generation and outreach platform that lets users apply filters to source targeted leads from platforms like Apollo.io and LinkedIn. The system verifies emails, enriches lead data with AI, and syncs everything with the CRM. Personalized AI-generated emails and LinkedIn messages are sent with automated follow-ups based on lead behavior. The platform also features lead scoring, engagement tracking, and a centralized dashboard, saving time, improving deliverability, and boosting conversion rates.
+
+Key Features:
+
+1. Targeted Lead Sourcing – Apply filters to extract qualified leads from Apollo.io, LinkedIn, and other platforms.
+
+2. AI-Powered Lead Enrichment & Email Verification – Clean, complete, and accurate contact data synced with CRM.
+
+3. Automated Multi-Channel Outreach – Personalized AI-generated emails and LinkedIn messages with behavioral follow-ups.
+
+4. Real-Time Engagement Tracking & Scoring – Monitor lead activity and prioritize based on interaction levels.
+
+Objective:
+
+To develop an end-to-end automated B2B lead generation and outreach platform that streamlines lead sourcing, enrichment, engagement, and CRM synchronization, empowering users to scale outreach efficiently and effectively.
+
+Outcome:
+
+A powerful, AI-enhanced lead generation system that delivers verified, enriched leads, automates personalized outreach across channels, and provides actionable insights through a centralized dashboard, resulting in higher productivity, improved deliverability, and increased conversion rates.
+
+Project Title: AI Inbound Call Handling System (USA)
+
+Project Description:
+
+We developed an AI-powered inbound call handling system designed to manage customer calls intelligently and autonomously with 24/7 availability. At the core of the system is Grok AI, which enables emotionally intelligent, natural voice conversations that replicate human interaction. The solution seamlessly integrates with 3CX, a business-grade VoIP telephony platform, to manage call routing and infrastructure. Additionally, it is fully connected to HubSpot CRM, automatically logging call data, updating contacts, and maintaining workflow continuity. This virtual AI receptionist offers low-latency, human-like engagement, ensuring that every customer interaction feels personalized, efficient, and professionally managed—without human intervention.
+
+Key Features:
+
+1. Emotionally Intelligent Voice AI – Grok AI enables context-aware, empathetic conversations that replicate human tone and understanding.
+
+2. 24/7 Inbound Call Handling – Always-on virtual receptionist that intelligently manages customer inquiries without human assistance.
+
+3. 3CX Telephony Integration – Seamlessly connects with VoIP infrastructure for intelligent call routing and management.
+
+4 HubSpot CRM Sync – Automatically logs call details, updates contact information, and ensures continuity in customer engagement workflows.
+
+Objective:
+
+To create an AI-powered virtual call attendant capable of delivering emotionally aware, real-time voice conversations while integrating seamlessly with existing telephony (3CX) and CRM (HubSpot) systems.
+
+Outcome:
+
+A fully automated, 24/7 virtual receptionist that handles inbound customer calls with human-like empathy, logs all interactions in HubSpot CRM, and routes calls via 3CX—enhancing customer experience and reducing operational overhead.
+
+Project Title: Implementing simple AI functionality in Laravel Code – (USA)
+
+Project Title: Implementing simple AI functionality in Laravel Code – (USA)
+
+Project Title: Implementing simple AI functionality in Laravel Code – (USA)
+
+Project Description:
+
+We’ve worked on a Laravel-based healthcare project where I automated the process of generating well-formatted patient summaries using ChatGPT. Previously, this was done manually, copying and pasting data into ChatGPT, but I integrated it directly into the system to streamline the workflow. All development was done securely via VPN, as per client requirements.
+
+Key Features:
+
+1. AI Integration – Automated ChatGPT integration to generate clean, well-formatted narrative summaries from patient form data.
+
+2. Laravel Upgrade & Enhancement – Modernized an existing Laravel system to include AI-driven automation.
+
+3. Secure Deployment – All code was uploaded via a secure VPN environment, following client protocols.
+
+4. Healthcare-Focused Development – Tailored the solution specifically for healthcare workflows and patient data handling.
+
+Objective:
+
+To eliminate the manual step of copying patient summaries into ChatGPT by integrating AI directly into the Laravel system, improving efficiency and output quality.
+
+Outcome:
+
+ A streamlined, automated process that generates high-quality, formatted patient summaries within the Laravel platform, reducing manual work and ensuring consistency across all patient reports.Project Title: Live E-Commerce Chatbot for Enhanced Customer Interaction – (Italy)
+
+Project Description:
+
+The objective of this project is to develop a live chatbot that will be integrated with an e-commerce website, aimed at elevating the customer service experience. This AI-powered chatbot will be designed to interact with customers in real-time, addressing their queries, collecting their details, and providing personalized product recommendations with links.
+
+Key Features:
+
+1. Real-Time Customer Interaction: The chatbot will engage with customers visiting the e-commerce site, offering instant responses to inquiries.
+
+2. Data Collection: It will gather essential customer details to facilitate a tailored shopping experience and for future marketing strategies.
+
+3. Query Resolution: The chatbot will be equipped to answer a wide range of customer questions regarding products, services, and policies.
+
+4. Product Recommendations: Based on the customer's query, the chatbot will suggest relevant product links, guiding them towards a potential purchase.
+
+Objective:
+
+The project aims to enhance customer engagement, improve response times, and streamline the shopping experience on the e-commerce platform.
+
+Outcome:
+
+Upon completion, the e-commerce website will feature a sophisticated chatbot that not only boosts customer satisfaction through prompt service but also supports sales by recommending products. This integration will ensure that customers receive the assistance they need while freeing up human agents to handle more complex issues.
+
+Project Title: Create simple pre-train Whatsapp Chatbot using OpenAI API – (Singapore)
+
+Project Description:
+
+We've developed a WhatsApp auto-reply chatbot using OpenAI's ChatGPT and integrated it with a WhatsApp API (like Wassenger) using Node.js. The chatbot sends smart, automated replies based on message triggers and is designed to support multi-language conversations in the future. I also assisted the client in setting up their API key and ensured the bot followed best practices for natural and engaging interactions.
+
+Key Features:
+
+1. AI-Powered Responses – Integrated ChatGPT to generate intelligent, context-aware replies on WhatsApp.
+
+2. Trigger-Based Automation – Configured message triggers for auto-replies to common queries.
+
+3. API Integration – Used Wassenger API with Node.js for seamless WhatsApp connectivity.
+
+4. Scalable for Multi-language Support – Designed the system to easily expand into multiple languages in the future.
+
+Objective:
+
+To automate WhatsApp replies using OpenAI’s ChatGPT, improving response efficiency and user engagement, with a scalable architecture for future multilingual support.
+
+Outcome:
+
+A fully functional AI chatbot that automatically replies to WhatsApp messages based on defined triggers, integrated through a reliable API. It reduces manual handling, enhances customer interaction, and is future-ready for multilingual communication.Link:  https://alientime.sg/https://mega.nz/file/2BdRiShD#coAoDjzmql4rH_ttiksTagtrxz_aN2sngwzzC7Sw3OE6598645830 
+
+Project Title: AI-Powered Lesson Plan Generator Development – (Kenya)
+
+Project Description:
+
+We've built an AI-powered lesson plan generator using open-source technologies and integrated GPT-4 to generate high-quality educational content. The project focused on delivering a user-friendly platform that meets modern educational standards. Despite a tight deadline, I successfully delivered a working prototype with a clean UI and reliable AI functionality tailored for educators.
+
+Key Features:
+
+1. GPT-4 Integration – Utilized GPT-4 to generate structured, curriculum-aligned lesson plans dynamically.
+
+2. Open-Source Tech Stack – Built using flexible, scalable open-source technologies for cost-effective deployment.
+
+3. User-Friendly Interface – Designed a clean and intuitive UI to simplify lesson creation for educators.
+
+4. Standards-Based Output – Ensured that the lesson plans adhere to educational standards and learning goals.
+
+Objective:
+
+To develop a fast, intelligent, and user-friendly tool that helps educators automatically generate structured lesson plans using AI, saving time and enhancing content quality.
+
+Outcome:A fully functional AI-based lesson plan generator that delivers well-structured, ready-to-use lesson content with minimal user input, streamlining the planning process for teachers and making high-quality education more accessible.Link:  https://smartpedagogy.org/
+
+https://mega.nz/file/TNkjWQYY#Zh9hQoe_jNVVvIuMvkVceDYlW9b3vKsbf_XbdNkHVik 
+
+Project Title: AI Agentic Chatbot for Electronics Refurbishing – (USA)
+
+Project Description:
+
+We've developed an AI agent tailored for an IT Help Desk, focused specifically on troubleshooting and responding to common issues related to Apple products like MacBooks, iPhones, and iPads. The chatbot was designed to efficiently handle basic IT inquiries, reduce support load, and provide accurate responses in real-time. I also ensured it aligned closely with existing workflows and was ready for immediate use.
+
+Key Features:
+
+1. Apple Device Support – The chatbot specializes in addressing common issues with MacBooks, iPhones, and iPads.
+
+2. AI-Powered Responses – Uses intelligent natural language processing to provide instant and relevant support answers.
+
+3. Pre-Trained Knowledge Base – Equipped with pre-loaded solutions to frequently asked IT help desk questions.
+
+4. Plug-and-Play Readiness – Designed for easy integration into existing systems with minimal setup required.
+
+Objective:
+
+To build an AI-powered IT help desk agent that can autonomously respond to and resolve basic Apple product-related queries, improving support efficiency and reducing the need for human intervention.
+
+Outcome:
+
+ A smart, reliable IT help desk chatbot that provides instant support for Apple devices, streamlining user assistance, minimizing ticket volume, and enhancing the overall IT support experience.
+
+Link: https://tekhelpai.tekhouz.com/
+
+Project Title: WhatsApp Real Estate Transaction Assistant Bot – (Dubai)
+
+Project Description:
+
+This project focuses on creating a cutting-edge chatbot tailored for use within WhatsApp, targeting the real estate industry. The chatbot's primary function is to simplify real estate transactions by automatically connecting agents listing properties with those representing potential buyers through an AI-driven matching system.
+
+Key Features:
+
+1. WhatsApp Integration: The chatbot will operate within the popular messaging app, making it accessible to a wide user base.
+
+2. AI-Based Property Matching: Utilizing artificial intelligence, the chatbot will intelligently match property listings with buyer agents' search criteria.
+
+3. Automated Listings: Agents can easily submit property details, which the chatbot will catalog for future matching and inquiries.
+
+4. Efficient Search Process: Buyer agents can input specific requirements, and the chatbot will provide them with matching listings from the database.
+
+5. Direct Agent Communication: Once a match is found, the chatbot facilitates direct communication between the listing and buyer agents within WhatsApp.
+
+Objective:
+
+The goal is to revolutionize the real estate sector by providing a seamless, automated platform for property transactions, reducing the time and effort typically required for property listing and search activities.
+
+Outcome:
+
+The successful deployment of this WhatsApp chatbot will lead to a more streamlined and efficient process for real estate transactions, enhancing productivity for agents and satisfaction for clients. It will set a new standard for real estate interactions on messaging platforms.
+
+Project Title: Live Chatbot Development for Travel Agency Query Resolution – (Australia)
+
+Project Description:
+
+We are embarking on an exciting project to develop a live chatbot specifically tailored for a travel agency's internal operations. This chatbot will leverage the power of OpenAI's language learning models to interact with the agency's BigQuery database, providing quick and accurate responses to various data queries.
+
+Key Features:
+
+1. Integration with BigQuery: The chatbot will be seamlessly integrated with the travel agency's existing BigQuery database, allowing for real-time data access and query resolution.
+
+2. Custom Query Handling: It will handle specific queries such as "How many bookings by XYZ customer?" and "Provide customer details for this PNR number."
+
+3. Reporting: The chatbot will have the capability to compile a list of bookings within a specified time frame, such as "List of bookings this week," and generate reports.
+
+4. Export Functionality: Users will have the option to design custom reports and export them in CSV format for further analysis or record-keeping.
+
+Objective:
+
+The primary goal of this project is to enhance the efficiency of the travel agency's internal processes by providing staff with an intuitive tool for accessing booking information and generating reports on demand.
+
+Outcome:
+
+Upon completion, the travel agency will have a robust live chatbot that not only improves operational efficiency but also enables staff to focus on more complex tasks by automating routine data inquiries.
+
+Project Title: Text Translation System Development for English, Hindi and Hinglish – (India)
+
+Project Description:
+
+Developed an AI-based document translation system using Python and OpenAI API for a government project. The system translates official documents from English to Hindi and Hinglish, enabling easier understanding for native language speakers across departments and the public sector.
+
+Key Features:
+
+1. Translates English text and full-length documents into both Hindi and Hinglish using AI for natural and context-aware output.
+
+ 
+
+2. Supports document input formats such as PDF, Word, and plain text to allow seamless content translation.
+
+ 
+
+3. Utilizes OpenAI's language models to ensure high-quality, grammatically correct, and easy-to-read translations.
+
+ 
+
+4. Offers fast processing of large documents with consistent tone, improving accessibility and communication within departments.
+
+Objective:
+
+The objective of this project was to develop an AI-powered document translation system that translates official government documents from English to Hindi and Hinglish. This aims to improve accessibility, comprehension, and communication for native language speakers within government departments and the general public.
+
+Outcome:Improved document clarity and understanding among Hindi and Hinglish speakers, reducing manual translation effort and enhancing communication efficiency in government operations.
+
+Link: http: //52.66.212.93:8501/
+
+Project Title: AI/OCR data extraction module in PHP – (USA)
+
+Project Description:
+
+We’ve developed a standalone OCR module in PHP 8.1+ that extracts key flight details, like arrival/departure times and flight numbers, from various airline ticket formats (PDF, JPEG, PNG). It supports all trip types (arrival-only, departure-only, round-trip) and returns clean JSON output. The module was tested across 10–15 different ticket formats to ensure accuracy and reliability.
+
+Key Features:
+
+1. Multi-format OCR Support – Extracts travel data from PDFs, JPEGs, and PNGs across various airline ticket formats.
+
+2. Trip Type Flexibility – Handles arrival-only, departure-only, and round-trip tickets.
+
+3. Structured Output – Returns extracted flight details (times, numbers, etc.) in clean JSON format.
+
+4. Robust Testing – Validated on 10–15 ticket samples to ensure accuracy and reliability.
+
+Objective:
+
+To develop a reliable and standalone OCR module in PHP that accurately extracts key flight details from various ticket formats and file types, providing the data in structured JSON format to support travel-related applications or systems.
+
+Outcome:
+
+The outcome is a PHP-based OCR module that extracts flight details from various ticket formats and file  types, supports all trip types, outputs data in JSON, and is tested for accuracy across 10–15 samples.Project Title: AI-Enabled Patient Appointment Confirmation and Rescheduling Bot – (Canada)
+
+Project Description:
+
+This project involves the creation of an advanced AI automation bot designed to streamline the appointment management process for healthcare providers. The bot will utilize AI-driven voice calls to contact patients directly, confirming upcoming appointments or facilitating rescheduling as needed. Tool used in this project (VAPI, make.com. Go High Level) 
+
+Key Features:
+
+1. Automated Voice Calls: The bot will place automated calls to patients' phone numbers, using natural language processing to interact in a human-like manner.
+
+2. Appointment Confirmation: During the call, patients will be able to confirm their attendance for the booked appointment through voice commands.
+
+3. Intelligent Rescheduling: If a patient needs to reschedule, the bot will offer available time slots and update the appointment schedule accordingly.
+
+4. Seamless Integration: The bot will integrate with the healthcare provider's existing appointment scheduling system for real-time updates and accuracy.
+
+Objective:
+
+The aim of this project is to enhance patient engagement and reduce no-show rates by automating the appointment confirmation process, thereby saving time for both healthcare staff and patients.
+
+Outcome:
+
+The successful implementation of this AI automation bot will result in a more efficient appointment system, with increased convenience for patients and a reduction in administrative workload for healthcare providers.
